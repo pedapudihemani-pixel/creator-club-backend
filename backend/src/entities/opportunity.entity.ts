@@ -37,7 +37,7 @@ export class Opportunity {
   @Column({ name: 'start_date', type: 'varchar', length: 40, default: '' })
   startDate: string;
 
-  @Column({ type: 'text', default: '' })
+  @Column({ type: 'text', nullable: true })
   description: string;
 
   @Column({ name: 'is_active', type: 'boolean', default: true })

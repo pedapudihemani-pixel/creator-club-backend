@@ -46,7 +46,7 @@ export class User {
   @Column({ type: 'varchar', length: 120, default: '' })
   location: string;
 
-  @Column({ type: 'text', default: '' })
+  @Column({ type: 'text', nullable: true })
   bio: string;
 
   @Column({ name: 'avatar_url', type: 'varchar', length: 500, nullable: true })

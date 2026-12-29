@@ -28,7 +28,7 @@ export class ProfileMedia {
   @Column({ type: 'varchar', length: 200, default: '' })
   title: string;
 
-  @Column({ type: 'text', default: '' })
+  @Column({ type: 'text', nullable: true })
   caption: string;
 
   @Column({ type: 'varchar', length: 20, nullable: true })
